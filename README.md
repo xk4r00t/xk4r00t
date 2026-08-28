@@ -177,13 +177,6 @@ regulated environments.
 
 ---
 
-## Education
-
-**University Diploma in Computer Science & Industrial Computing** — France
-Licence: Wireless & High-Speed Networks
-
----
-
 ## Work with me
 
 Good fits: **owning a feature or product end-to-end**, AI/LLM integration into an existing product,
